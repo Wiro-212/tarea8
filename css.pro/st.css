@@ -1,0 +1,47 @@
+.p{
+    background-color: red;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas: "t t t"
+                        "m m m"
+                        "c1 c2 car"
+                        "pi pi pi";
+}
+.t{
+    background-color: aquamarine;
+    grid-area: t;
+    padding: 10px;
+    text-align: center;
+}
+.m{
+    background-color: azure;
+    grid-area: m;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.c1{
+    background-color: azure;
+    grid-area: c1;
+    display: flex;
+    justify-content: center;
+}
+.c2{
+    background-color: azure;
+    grid-area: c2;
+    display: flex;
+    justify-content: center;
+}
+.car{
+    background-color: azure;
+    grid-area: car;
+    display: flex;
+    justify-content: center;
+}
+.pi{
+    background-color: aquamarine;
+    grid-area: pi;
+    text-align: center;
+}
